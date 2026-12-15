@@ -22,3 +22,4 @@ Orca 원격 작업 환경과 Hermes 사용법, 연구실 GitHub 이슈 운영을
 ## 작업 기록
 
 - [Hermes Kanban 문서 작성 계획](docs/superpowers/plans/2026-10-26-hermes-kanban-documentation.md) · 2026년 10월 26일 작성
+- [Copilot UI 데모](docs/copilot-demo/README.md) · 전체 채팅, 지식 그래프, 에이전트 협업 흐름
