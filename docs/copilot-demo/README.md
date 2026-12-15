@@ -15,6 +15,19 @@
 | Agentic Flow | 어떤 에이전트가 다른 에이전트에 일을 넘기는가? |
 | Schedule | 예약된 작업은 언제 실행될 예정인가? |
 
+## 왼쪽 메뉴로 둘러보기
+
+전체 채팅에서 사이드바의 13개 메뉴를 열고, 각 화면 오른쪽 상단의 **Back to chat**으로 돌아올 수 있다. **Chat**은 시작 화면이고, **Orchestration**은 기존 Agentic Flow와 Schedule로 연결된다.
+
+| 영역 | 메뉴 |
+| --- | --- |
+| 개요·노출 관리 | Home, CTEM |
+| 작업 | Work, Tasks, Operations, Presentations, Files |
+| 에이전트 제작 | Agent Studio, Knowledge, Prompts, Templates, Skills |
+| 연결 관리 | Tools & Integrations |
+
+사이드바의 **Knowledge**는 자료 목록이다. 알림·자산·과거 케이스 사이의 관계는 채팅 답변 아래 **Knowledge graph**에서 확인한다. 각 화면은 수치, 목록, 상세 요약을 샘플 데이터로 보여준다. 하위 화면 사이의 직접 이동은 연결하지 않았으며, 다른 메뉴를 보려면 채팅으로 돌아간다.
+
 ## 구현 범위
 
 - 구현: 편집 가능한 Figma 화면, 화면 간 클릭 전환, 샘플 지식 그래프, 초안 검토·저장·거절 화면, 협업 그래프와 일정 보기.
